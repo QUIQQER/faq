@@ -135,7 +135,7 @@ class Accordion extends QUI\Control
             }
 
             if (is_scalar($content) && $content !== '') {
-                $contentHtml = '<div class="quiqqer-faqAccordion-item-content-pageContent">' . $content . '</div>';
+                $contentHtml = '<div class="default-content quiqqer-faqAccordion-item-content-pageContent">' . $content . '</div>';
             }
 
             $entryContent = implode(' ', array_filter([$shortHtml, $contentHtml]));
